@@ -183,7 +183,6 @@ export const strings = {
   WISHLIST_NOTE: 'Poznámka',
   WISHLIST_OPTIONAL: 'Nepovinné',
   WISHLIST_PLEDGE_DUPLICATE: 'Item already pledged for',
-  WISHLIST_PLEDGE_ITEM: 'Rezervovat',
   WISHLIST_PLEDGE_SUCCESS: 'Úspěšně zarezervováno!',
   WISHLIST_PLEDGE: 'Rezervovat',
   WISHLIST_PLEDGED: (pledgedBy) => `Zarezervováno ${pledgedBy}`,

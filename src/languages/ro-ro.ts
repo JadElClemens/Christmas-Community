@@ -188,7 +188,6 @@ export const strings = {
   WISHLIST_NOTE: 'Notă',
   WISHLIST_OPTIONAL: 'Opțional',
   WISHLIST_PLEDGE_DUPLICATE: 'Cineva a rezervat deja acest produs',
-  WISHLIST_PLEDGE_ITEM: 'Rezervați cadoul',
   WISHLIST_PLEDGE_SUCCESS: 'Ați rezervat cadoul!',
   WISHLIST_PLEDGE: 'Rezervați cad',
   WISHLIST_PLEDGED: (pledgedBy) => `Rezervat de către ${pledgedBy}`,
@@ -200,7 +199,7 @@ export const strings = {
   WISHLIST_REMOVE_GUARD: 'Utilizatorul nu este corect',
   WISHLIST_REMOVE_MISSING: 'Aricolul nu a putut fi găsit',
   WISHLIST_REMOVE_SUCCESS: 'Șters cu succes din lista cu dorințe',
-  WISHLIST_SUGGEST: 'Sugerați articol',
+  WISHLIST_SUGGEST: 'Sugerați',
   WISHLIST_TITLE: (name) =>
     `${_CC.config.siteTitle} - Lista cu Dorințe - ${name}`,
   WISHLIST_UNPLEDGE_GUARD: 'Nu ați rezervat acest produs', // should never happen unless someone makes their own http requests

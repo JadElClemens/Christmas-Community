@@ -186,7 +186,6 @@ export const strings = {
   WISHLIST_NOTE: 'Notas',
   WISHLIST_OPTIONAL: 'Opcional',
   WISHLIST_PLEDGE_DUPLICATE: 'Producto ya está comprometido',
-  WISHLIST_PLEDGE_ITEM: 'Comprometer producto',
   WISHLIST_PLEDGE_SUCCESS: '¡Producto comprometido!',
   WISHLIST_PLEDGE: 'Comprometer',
   WISHLIST_PLEDGED: (pledgedBy) => `Comprometido por ${pledgedBy}`,
@@ -198,7 +197,7 @@ export const strings = {
   WISHLIST_REMOVE_GUARD: 'Usuario no es correcto',
   WISHLIST_REMOVE_MISSING: 'No se pudo encontrar este producto',
   WISHLIST_REMOVE_SUCCESS: '¡Eliminado de la lista de deseos!',
-  WISHLIST_SUGGEST: 'Sugerir producto',
+  WISHLIST_SUGGEST: 'Sugerir',
   WISHLIST_TITLE: (name) =>
     `${_CC.config.siteTitle} - Lista de deseos - ${name}`,
   WISHLIST_UNPLEDGE_GUARD: 'No se comprometió a esto', // should never happen unless someone makes their own http requests

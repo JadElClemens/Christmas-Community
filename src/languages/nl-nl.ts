@@ -188,7 +188,6 @@ export const strings = {
   WISHLIST_NOTE: 'Opmerking',
   WISHLIST_OPTIONAL: 'Optioneel',
   WISHLIST_PLEDGE_DUPLICATE: 'Item is al door iemand beloofd',
-  WISHLIST_PLEDGE_ITEM: 'Beloof item',
   WISHLIST_PLEDGE_SUCCESS: 'Item is door je beloofd!',
   WISHLIST_PLEDGE: 'Beloof',
   WISHLIST_PLEDGED: (pledgedBy) => `Beloofd door ${pledgedBy}`,
@@ -200,7 +199,7 @@ export const strings = {
   WISHLIST_REFRESH_SUCCESS: 'Data is ververst!',
   WISHLIST_REMOVE_GUARD: 'Verkeerde gebruiker',
   WISHLIST_REMOVE_SUCCESS: 'Verwijderd van verlanglijst',
-  WISHLIST_SUGGEST: 'Stel item voor',
+  WISHLIST_SUGGEST: 'Stel',
   WISHLIST_TITLE: (name) => `${_CC.config.siteTitle} - Verlanglijst - ${name}`,
   WISHLIST_UNPLEDGE_GUARD: 'Dit heb jij niet beloofd', // should never happen unless someone makes their own http requests
   WISHLIST_UNPLEDGE_SUCCESS: 'Belofte voor item verwijderd!',

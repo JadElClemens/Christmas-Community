@@ -188,7 +188,6 @@ export const strings = {
   WISHLIST_NOTE: 'Note',
   WISHLIST_OPTIONAL: 'Optionnel',
   WISHLIST_PLEDGE_DUPLICATE: 'Vous avez déjà promis pour',
-  WISHLIST_PLEDGE_ITEM: 'Je promets',
   WISHLIST_PLEDGE_SUCCESS: "L'article a été promis avec succès",
   WISHLIST_PLEDGE: 'Promettre',
   WISHLIST_PLEDGED: (pledgedBy) => `Promis par: ${pledgedBy}`,
@@ -201,7 +200,7 @@ export const strings = {
   WISHLIST_REMOVE_MISSING: "Impossible de trouver l'article",
   WISHLIST_REMOVE_SUCCESS:
     'Article supprimé de la liste de souhaits avec succès',
-  WISHLIST_SUGGEST: 'Suggérer un article',
+  WISHLIST_SUGGEST: 'Suggérer',
   WISHLIST_TITLE: (name) =>
     `${_CC.config.siteTitle} - Liste de souhaits - ${name}`,
   WISHLIST_UNPLEDGE_GUARD: 'Vous ne vous êtes pas engagé pour cela', // should never happen unless someone makes their own http requests

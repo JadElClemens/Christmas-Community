@@ -184,7 +184,6 @@ export const strings = {
   WISHLIST_NOTE: 'Notat',
   WISHLIST_OPTIONAL: 'Valgfritt',
   WISHLIST_PLEDGE_DUPLICATE: 'Elementet er allerede reservert',
-  WISHLIST_PLEDGE_ITEM: 'Reserver element',
   WISHLIST_PLEDGE_SUCCESS: 'Elementet ble reservert!',
   WISHLIST_PLEDGE: 'Reserver',
   WISHLIST_PLEDGED: (pledgedBy) => `Reservert av ${pledgedBy}`,
@@ -196,7 +195,7 @@ export const strings = {
   WISHLIST_REFRESH_SUCCESS: 'Data ble oppdatert!',
   WISHLIST_REMOVE_GUARD: 'Feil bruker',
   WISHLIST_REMOVE_SUCCESS: 'Fjernet fra ønskeliste',
-  WISHLIST_SUGGEST: 'Foreslå element',
+  WISHLIST_SUGGEST: 'Foreslå',
   WISHLIST_TITLE: (name) => `${_CC.config.siteTitle} - Ønskeliste - ${name}`,
   WISHLIST_UNPLEDGE_GUARD: 'Du har ikke reservert dette elementet', // should never happen unless someone makes their own http requests
   WISHLIST_UNPLEDGE_SUCCESS: 'Reservasjonen for elementet ble trukket!',

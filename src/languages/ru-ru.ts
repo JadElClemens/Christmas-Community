@@ -217,7 +217,6 @@ export const strings = {
   WISHLIST_NOTE: 'Примечание',
   WISHLIST_OPTIONAL: 'Необязательно',
   WISHLIST_PLEDGE_DUPLICATE: 'Предмет уже зарезервирован',
-  WISHLIST_PLEDGE_ITEM: 'Зарезервировать предмет',
   WISHLIST_PLEDGE_SUCCESS: 'Предмет успешно зарезервирован!',
   WISHLIST_PLEDGE: 'Зарезервировать',
   WISHLIST_PLEDGED: (pledgedBy) => `Зарезервирован ${pledgedBy}`,
@@ -230,7 +229,7 @@ export const strings = {
   WISHLIST_REFRESH_SUCCESS: 'Данные успешно обновлены!',
   WISHLIST_REMOVE_GUARD: 'Неверный пользователь',
   WISHLIST_REMOVE_SUCCESS: 'Успешно удалено из списка желаний',
-  WISHLIST_SUGGEST: 'Предложить предмет',
+  WISHLIST_SUGGEST: 'Предложить',
   WISHLIST_TITLE: (name) =>
     `${_CC.config.siteTitle} - Список желаний - ${name}`,
   WISHLIST_UNPLEDGE_GUARD: 'Вы не зарезервировали этот предмет',

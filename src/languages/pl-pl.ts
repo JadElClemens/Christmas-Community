@@ -213,7 +213,6 @@ export const strings = {
   WISHLIST_NOTE: 'Notatka',
   WISHLIST_OPTIONAL: 'Opcjonalnie',
   WISHLIST_PLEDGE_DUPLICATE: 'Ten prezent już został zarezerwowany',
-  WISHLIST_PLEDGE_ITEM: 'Zadeklaruj prezent',
   WISHLIST_PLEDGE_SUCCESS: 'Pomyślnie zadeklarowano prezent!',
   WISHLIST_PLEDGE: 'Zadeklaruj',
   WISHLIST_PLEDGED: (pledgedBy) => `Zadeklarowany przez ${pledgedBy}`,
@@ -226,7 +225,7 @@ export const strings = {
   WISHLIST_REFRESH_SUCCESS: 'Pomyślnie odświeżono dane!',
   WISHLIST_REMOVE_GUARD: 'Niepoprawny użytkownik',
   WISHLIST_REMOVE_SUCCESS: 'Pomyślnie usunięto z listy',
-  WISHLIST_SUGGEST: 'Zasugeruj prezent',
+  WISHLIST_SUGGEST: 'Zasugeruj',
   WISHLIST_TITLE: (name) => `${_CC.config.siteTitle} - Lista Życzeń - ${name}`,
   WISHLIST_UNPLEDGE_GUARD: 'To nie ty zadeklarowałeś ten prezent', // should never happen unless someone makes their own http requests
   WISHLIST_UNPLEDGE_SUCCESS: 'Pomyślnie wycofano deklaracje',

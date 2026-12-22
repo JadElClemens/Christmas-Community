@@ -180,7 +180,6 @@ export const strings = {
   WISHLIST_NOTE: 'Beskrivelse',
   WISHLIST_OPTIONAL: 'Frivilligt',
   WISHLIST_PLEDGE_DUPLICATE: 'Gaven er allerede reserveret',
-  WISHLIST_PLEDGE_ITEM: 'Reservér gave',
   WISHLIST_PLEDGE_SUCCESS: 'Gaven er nu reserveret',
   WISHLIST_PLEDGE: 'Reservér',
   WISHLIST_PLEDGED: (pledgedBy) => `Reserveret af ${pledgedBy}`,
@@ -192,7 +191,7 @@ export const strings = {
   WISHLIST_REFRESH_SUCCESS: 'Gavedata er genindlæst',
   WISHLIST_REMOVE_GUARD: 'Forkert bruger',
   WISHLIST_REMOVE_SUCCESS: 'Gaven er fjernet fra ønskelisten',
-  WISHLIST_SUGGEST: 'Foreslå gave',
+  WISHLIST_SUGGEST: 'Foreslå',
   WISHLIST_TITLE: (name) => `Ønskeliste - ${name}`,
   WISHLIST_UNPLEDGE_GUARD: 'Fejl - du har ikke reserveret denne gave', // should never happen unless someone makes their own http requests
   WISHLIST_UNPLEDGE_SUCCESS: 'Reservationen er nu fjernet',

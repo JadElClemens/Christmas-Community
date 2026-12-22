@@ -234,7 +234,6 @@ export const strings = {
   WISHLIST_NOTE: 'Note',
   WISHLIST_OPTIONAL: 'Optionnel',
   WISHLIST_PLEDGE_DUPLICATE: 'Article déjà promis pour',
-  WISHLIST_PLEDGE_ITEM: "Je l'offre",
   WISHLIST_PLEDGE_SUCCESS: "L'article a été promis avec succès!",
   WISHLIST_PLEDGE: "Je l'offre",
   WISHLIST_PLEDGED: (pledgedBy) => `Promis par ${pledgedBy}`,
@@ -246,7 +245,7 @@ export const strings = {
   WISHLIST_REFRESH_SUCCESS: 'Données actualisées avec succès!',
   WISHLIST_REMOVE_GUARD: 'Utilisateur incorrect',
   WISHLIST_REMOVE_SUCCESS: 'Supprimé avec succès de la liste de souhaits',
-  WISHLIST_SUGGEST: 'Suggérer un cadeau',
+  WISHLIST_SUGGEST: 'Suggérer',
   WISHLIST_TITLE: (name) => `${_CC.config.siteTitle} - Liste d'envie - ${name}`,
   WISHLIST_UNPLEDGE_GUARD: 'Vous ne vous êtes pas engagé pour cela', // should never happen unless someone makes their own http requests
   WISHLIST_UNPLEDGE_SUCCESS: "L'article a été annulé avec succès !",

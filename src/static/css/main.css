@@ -79,6 +79,14 @@ ul.noStyle li {
     text-align: left;
     word-break: keep-all;
   }
+
+  #wishlist-table tr:not(.detail):not(.is-empty):not(.table-footer) td.action-cell::before {
+    margin-right: 0;
+  }
+
+  #wishlist-table tr:not(.detail):not(.is-empty):not(.table-footer) td.action-cell {
+    justify-content: center;
+  }
 }
 
 .ugc {

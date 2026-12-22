@@ -202,7 +202,6 @@ export const strings = {
   WISHLIST_NOTE: 'Bemerkung',
   WISHLIST_OPTIONAL: 'Optional',
   WISHLIST_PLEDGE_DUPLICATE: 'Eintrag ist bereits reserviert',
-  WISHLIST_PLEDGE_ITEM: 'Reservieren',
   WISHLIST_PLEDGE_SUCCESS: 'Eintrag erfolgreich reserviert!',
   WISHLIST_PLEDGE: 'Reservieren',
   WISHLIST_PLEDGED: (pledgedBy) => `Reserviert von ${pledgedBy}`,
@@ -214,7 +213,7 @@ export const strings = {
   WISHLIST_REFRESH_SUCCESS: 'Daten erfolgreich erneuert!',
   WISHLIST_REMOVE_GUARD: 'Falscher Nutzer',
   WISHLIST_REMOVE_SUCCESS: 'Erfolgreich von der Wunschliste entfernt',
-  WISHLIST_SUGGEST: 'Eintrag vorschlagen',
+  WISHLIST_SUGGEST: 'Vorschlagen',
   WISHLIST_TITLE: (name) => `${_CC.config.siteTitle} - Wunschliste - ${name}`,
   WISHLIST_UNPLEDGE_GUARD: 'Du hast das nicht reserviert', // should never happen unless someone makes their own http requests
   WISHLIST_UNPLEDGE_SUCCESS: 'Reservierung erfolgreich aufgehoben!',
